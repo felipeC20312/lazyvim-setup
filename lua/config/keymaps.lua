@@ -20,3 +20,22 @@ vim.api.nvim_create_autocmd("FileType", {
     })
   end,
 })
+
+-- Remove o atalho padrão <leader>ft para evitar conflito de prefixo
+vim.keymap.del("n", "<leader>ft")
+
+-- Mapeia o terminal horizontal (padrão) para <leader>fth
+vim.keymap.set("n", "<leader>fth", function()
+  Snacks.terminal(nil, { cwd = LazyVim.root() })
+end, { desc = "Terminal (Horizontal / Root)" })
+
+-- Mapeia o novo terminal vertical para <leader>ftv
+vim.keymap.set("n", "<leader>ftv", function()
+  Snacks.terminal(nil, {
+    cwd = LazyVim.root(),
+    win = {
+      position = "right",
+      width = 0.35,
+    },
+  })
+end, { desc = "Terminal (Vertical)" })
