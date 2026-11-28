@@ -1,0 +1,11 @@
+[tools]
+deno = "2.9.5"
+flutter = "3.13.5"
+go = "1.26.5"
+gradle = "8.14.3"
+java = "temurin-21.0.12+8.0.LTS"
+kotlin = "2.4.21"
+lua = "5.5.0"
+node = "26.7.0"
+php = "8.3.33"
+rust = "1.98.0"

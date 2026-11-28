@@ -35,7 +35,7 @@ vim.keymap.set("n", "<leader>ftv", function()
     cwd = LazyVim.root(),
     win = {
       position = "right",
-      width = 0.35,
+      width = 0.25,
     },
   })
 end, { desc = "Terminal (Vertical)" })
