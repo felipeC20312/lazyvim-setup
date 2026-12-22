@@ -1,6 +1,6 @@
+local duckydesert = require("colorscheme.duckydesert")
 -- local duckyiced = require("colorscheme.duckyiced")
 -- local duckysummer = require("colorscheme.duckysummer")
-local duckydesert = require("colorscheme.duckydesert")
 
 return {
   -- Catppuccin

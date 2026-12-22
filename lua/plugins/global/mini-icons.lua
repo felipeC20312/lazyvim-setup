@@ -35,11 +35,13 @@ return {
       game = { glyph = "󱧺", hl = "dkyOrange" },
       src = { glyph = "󰉋", hl = "dkyOrangeDeep" },
       core = { glyph = "󱁿", hl = "dkyYellowDeep" },
+      view = { glyph = "󱞊", hl = "dkyOrangeDeep" },
       test = { glyph = "󰙨", hl = "dkyYellow" },
       domain = { glyph = "󱋣", hl = "dkyOrange" },
       config = { glyph = "󱁿", hl = "dkyCian" },
       application = { glyph = "󰉋", hl = "dkyRed" },
       persistency = { glyph = "󰉋", hl = "dkyPurple" },
+      ["src-tauri"] = { glyph = "󰉋", hl = "dkyCian" },
     },
     default = {
       directory = { glyph = "󰉋", hl = "dkyGray" },

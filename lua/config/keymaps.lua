@@ -26,8 +26,14 @@ vim.keymap.del("n", "<leader>ft")
 
 -- Mapeia o terminal horizontal (padrão) para <leader>fth
 vim.keymap.set("n", "<leader>fth", function()
-  Snacks.terminal(nil, { cwd = LazyVim.root() })
-end, { desc = "Terminal (Horizontal / Root)" })
+  Snacks.terminal(nil, {
+    cwd = LazyVim.root(),
+    win = {
+      position = "bottom",
+      height = 0.28,
+    },
+  })
+end, { desc = "Terminal (Horizontal)" })
 
 -- Mapeia o novo terminal vertical para <leader>ftv
 vim.keymap.set("n", "<leader>ftv", function()
@@ -35,7 +41,7 @@ vim.keymap.set("n", "<leader>ftv", function()
     cwd = LazyVim.root(),
     win = {
       position = "right",
-      width = 0.25,
+      width = 0.28,
     },
   })
 end, { desc = "Terminal (Vertical)" })
